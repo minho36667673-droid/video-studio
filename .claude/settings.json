@@ -43,7 +43,17 @@
       "mcp__higgsfield__ads_studio_generate",
       "mcp__higgsfield__motion_control",
       "mcp__higgsfield__gpu_rent",
-      "mcp__higgsfield__gpu_job_start"
+      "mcp__higgsfield__gpu_job_start",
+      "mcp__higgsfield__video_analysis_create",
+      "mcp__higgsfield__separate_stems",
+      "mcp__higgsfield__remove_background",
+      "mcp__higgsfield__reframe",
+      "mcp__higgsfield__outpaint_image",
+      "mcp__higgsfield__editing_room_render_timeline",
+      "mcp__higgsfield__export_editing_room",
+      "mcp__higgsfield__generate_3d",
+      "mcp__higgsfield__voice_change",
+      "mcp__higgsfield__create_voice"
     ],
     "deny": [
       "Read(./.env)",

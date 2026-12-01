@@ -24,6 +24,12 @@ rea-video decompose media/ref/a.mp4 -o out/a/analysis --lang en --ocr-lang ko
 - HyperFrames 클라우드/Lambda/Cloud Run 렌더
 - 무료인 견적 조회(`balance`, `estimate_*_cost`)는 먼저 해도 된다.
 
+### 유료 AI는 Higgsfield 우선
+- 팀은 **Higgsfield Ultra** 를 결제해 두었다. 유료 AI 작업(이미지·영상·음성 생성, 영상 수정·연장, 업스케일, 배경 제거, 음원 분리, AI 영상 분석)은 **Higgsfield로 먼저** 한다.
+- Ultra여도 생성마다 크레딧이 차감된다. 견적 → 확인 → 실행 규칙은 그대로 지킨다.
+- Higgsfield로 **할 수 없는 일**이면 실행 전에 사용자에게 알린다: "Higgsfield로는 ○○가 안 됩니다. 대신 △△(무료/유료, 예상 비용)를 쓸 수 있어요." 그리고 다른 유료 서비스(Gemini, ChatCut, capsule-cinema 등)는 사용자가 고른 경우에만 쓴다.
+- 참고: rea-video의 `--vlm` 은 Gemini/OpenAI 호환 API만 지원해서 Higgsfield와 연결되지 않는다. AI 영상 분석이 더 필요하면 Higgsfield `video_analysis_create` 를 따로 쓴다 (유료, 확인 후).
+
 ## 3. 저작권·초상권
 - 남의 영상·음악·인물(얼굴·목소리)·로고·고유 카피는 결과물에 **그대로 쓰지 않는다.**
 - 레퍼런스에서는 **구조와 편집 방식만** 참고한다: 샷 순서, 컷 길이·리듬, 전환, 자막 배치·애니메이션, BPM·무드.
