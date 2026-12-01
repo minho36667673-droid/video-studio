@@ -53,9 +53,17 @@ rea-video decompose media/ref/a.mp4 -o out/a/analysis --lang en --ocr-lang ko
 | 분석 | `video-analyst` | rea-video로 샷 단위 분해 (무드·컷·자막·BPM) → `out/<p>/analysis/brief.md` |
 | 기획 | `remake-planner` | 리메이크 계획·샷리스트·대본 → `out/<p>/plan/` |
 | 편집 | `video-editor` | ffmpeg 컷·자막·믹스, HyperFrames 모션그래픽 → `out/<p>/edit/` |
+| 팩트 | `health-researcher` | 건강 주제 후보·근거 카드(출처 2개 이상) → `content/health/` |
 | AI 생성 | `ai-generator` | Higgsfield 등 AI 장면 생성. **항상 견적 → 확인 → 생성** |
 
 기본 흐름: 분석 → 기획 → (사용자 검토) → 편집 / AI 생성(견적 확인 후) → 최종 렌더.
+
+## 6-1. 건강 정보 콘텐츠 규칙
+- 목적: 팔로워 모으기. 특정 제품을 팔거나 홍보하지 않는다 (제품명·브랜드 대신 성분명 사용).
+- **근거 카드가 `검토 완료`(사람 확인) 상태일 때만** 대본·영상으로 만든다.
+- 영상에는 근거 강도 `확실` 인 사실만. "치료·예방·완치·100%·약 대신" 같은 표현 금지.
+- 모든 영상 끝에 "개인차가 있어요. 복용 중인 약이 있다면 약사·의사와 상담하세요." 를 넣는다.
+- AI 음성은 Higgsfield 음성 모델 사용 (견적 → 확인). 대본 1편 음성은 보통 1크레딧 안팎.
 
 ## 7. 스킬·플러그인
 - 프로젝트 스킬(`.claude/skills/`, 검사한 커밋 그대로 들어 있음): `hyperframes`, `hyperframes-cli`, `find-skills`, `skill-inspector`
