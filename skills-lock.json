@@ -1,0 +1,47 @@
+{
+  "_comment": "설치한 스킬·플러그인의 출처와 SkillSpector로 검사한 커밋. 업데이트할 때는 새 커밋을 다시 검사하고 이 파일과 docs/security-scan.md를 고친다.",
+  "scanned_with": "skillspector 2.13.7 (--no-llm)",
+  "scanned_at": "2026-12-01",
+  "entries": [
+    {
+      "name": "rea-video",
+      "kind": "plugin",
+      "install": ".claude/settings.json → extraKnownMarketplaces.rea-video + enabledPlugins[rea-video@rea-video]",
+      "repo": "JuneYaooo/rea-video",
+      "scanned_commit": "966fe40a3ca22bb15d3fab7935f0e24727163e20",
+      "note": "플러그인은 설치 시점의 최신 커밋을 받음. CLI(pip 패키지)는 별도 설치 — README 참고"
+    },
+    {
+      "name": "hyperframes",
+      "kind": "skill",
+      "path": ".claude/skills/hyperframes",
+      "repo": "heygen-com/hyperframes",
+      "subpath": "skills/hyperframes",
+      "scanned_commit": "b7732390817871e6391ef80023fabe11fc22451c"
+    },
+    {
+      "name": "hyperframes-cli",
+      "kind": "skill",
+      "path": ".claude/skills/hyperframes-cli",
+      "repo": "heygen-com/hyperframes",
+      "subpath": "skills/hyperframes-cli",
+      "scanned_commit": "b7732390817871e6391ef80023fabe11fc22451c"
+    },
+    {
+      "name": "find-skills",
+      "kind": "skill",
+      "path": ".claude/skills/find-skills",
+      "repo": "vercel-labs/skills",
+      "subpath": "skills/find-skills",
+      "scanned_commit": "6de9f49a6025650df82d05dabae7a0a5c3f254ad"
+    },
+    {
+      "name": "skill-inspector",
+      "kind": "skill",
+      "path": ".claude/skills/skill-inspector",
+      "repo": "NVIDIA/skillspector",
+      "subpath": "skills/skill-inspector",
+      "scanned_commit": "aadffa3c4284877924df1b63e559ec3e8318281c"
+    }
+  ]
+}
