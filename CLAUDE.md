@@ -27,6 +27,7 @@ rea-video decompose media/ref/a.mp4 -o out/a/analysis --lang en --ocr-lang ko
 ### 유료 AI는 Higgsfield 우선
 - 팀은 **Higgsfield Ultra** 를 결제해 두었다. 유료 AI 작업(이미지·영상·음성 생성, 영상 수정·연장, 업스케일, 배경 제거, 음원 분리, AI 영상 분석)은 **Higgsfield로 먼저** 한다.
 - Ultra여도 생성마다 크레딧이 차감된다. 견적 → 확인 → 실행 규칙은 그대로 지킨다.
+- **비싼 모델을 기본으로 쓰지 않는다.** 레퍼런스 영상의 수준(가벼움/보통/고급)에 맞춰 그 등급에서 가장 싼 모델부터 후보를 견적 내 비교해 보여준다. 기준표는 `.claude/agents/ai-generator.md`.
 - Higgsfield로 **할 수 없는 일**이면 실행 전에 사용자에게 알린다: "Higgsfield로는 ○○가 안 됩니다. 대신 △△(무료/유료, 예상 비용)를 쓸 수 있어요." 그리고 다른 유료 서비스(Gemini, ChatCut, capsule-cinema 등)는 사용자가 고른 경우에만 쓴다.
 - 참고: rea-video의 `--vlm` 은 Gemini/OpenAI 호환 API만 지원해서 Higgsfield와 연결되지 않는다. AI 영상 분석이 더 필요하면 Higgsfield `video_analysis_create` 를 따로 쓴다 (유료, 확인 후).
 
