@@ -5,6 +5,7 @@
 Higgsfield 도구 이름 앞부분: `mcp__94196b4f-b448-40cb-b528-c1e01874d4b2__` (generate_image_batch, generate_video_batch, generate_audio_batch, jobs_wait, balance)
 
 ## 규칙
+- 이 일은 가벼운 모델(haiku)의 ai-generator 팀원에게 맡긴다. 기다릴 때는 묶음 전체를 jobs_wait 한 번으로, 결과 확인은 모아보기 한 장으로.
 - **동시에 진행 중인 작업은 8개까지** (넘으면 "Rate limit reached: max 8 concurrent"). 한 번에 최대 8개만 제출하고, jobs_wait로 끝난 만큼 다음을 넣는다. 제출 실패(submission_failed)한 index는 나중에 다시 넣는다.
 - 예산: 2~7편 전체 상한 1,100크레딧 중 남은 한도 안에서. 시작 전 balance를 기록하고, 잔액이 **1,600 아래로 내려가면 멈추고 보고**한다.
 - 같은 요청을 이유 없이 두 번 넣지 않는다. 실패(failed/nsfw)만 다시 넣고, 다시 넣은 사실을 log에 적는다.
